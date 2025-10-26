@@ -1,0 +1,6 @@
+// finding the sum of first N natural number 
+num = int(input("number of N:")) // getting the input
+sum = 0 // initialising sum as 0
+for i in range(0,num+1):  // i am going from 0,1,2,3,4,5,6.........
+    sum = sum + i // no i am doing sum with 0 to i value when the for loop is running upto num+1
+print(sum) // now printing that sum when i have added sequently when for loop is iterating upto num+1 
